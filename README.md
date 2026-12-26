@@ -51,6 +51,14 @@ I enjoy working with data to understand patterns, prepare useful reports, and bu
 - [Power BI for Beginners: Interactive Dashboard Fundamentals](https://coursera.org/verify/J7IG3MATXZIX) — Coursera, Apr 2026
 - [MySQL with Information Technology](https://coursera.org/verify/LF5Q9YESHH3S) — Coursera, Apr 2026
 
+## Internship Experience
+
+- **Data Analyst Intern — Unified Mentor Private Limited**  
+  Completed a 3-month virtual internship from 15 Aug 2026 to 15 Nov 2026.
+
+- **Data Science Intern — Arrowstack Technologies**  
+  Completed a 1-month virtual internship from 1 Oct 2026 to 1 Nov 2026. Credential ID: AS-CERT-2026-4841.
+
 ## Connect With Me
 
 - **LinkedIn:** [Srishti Pandey](https://www.linkedin.com/in/srishti-pandey-7a0864331/)
