@@ -33,12 +33,23 @@ I enjoy working with data to understand patterns, prepare useful reports, and bu
 | [Nassau Shipping Route Analysis](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis) | Shipping data analysis and lead-time exploration |
 | [GDP Dashboard](https://github.com/krishankantpandey359-droid/gdp-dashboard) | GDP data exploration and interactive visualization |
 
-## Certifications
+## Certifications & Coursera Projects
 
-- AI for Data Analysis — Google
-- Data Science Capstone — Johns Hopkins University
-- Structuring Machine Learning Projects — DeepLearning.AI
-- Research Methodologies — Queen Mary University of London
+### Courses
+
+- [AI for Data Analysis](https://coursera.org/verify/P8QOCMLO2T2D) — Google, Dec 2026
+- [What is Data Science?](https://coursera.org/verify/PIWGIDN89SAH) — IBM, Aug 2026
+- [Programming Fundamentals](https://coursera.org/verify/XFDX5NSOKDN2) — Duke University, Jul 2026
+- [Structuring Machine Learning Projects](https://coursera.org/verify/DQ1QEJMTKNI5) — DeepLearning.AI, Jun 2026
+- [Improving Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization](https://coursera.org/verify/HEO14NQROZ9J) — DeepLearning.AI, May 2026
+- [Neural Networks and Deep Learning](https://coursera.org/verify/H27P0JOAPO6Q) — DeepLearning.AI, May 2026
+- [Fundamentals of Visualization with Tableau](https://coursera.org/verify/VDL79CRASNZF) — University of California, Davis, Apr 2026
+- [Introduction to Relational Databases (RDBMS)](https://coursera.org/verify/FCBUXVZ7714J) — IBM, Apr 2026
+
+### Guided Projects
+
+- [Power BI for Beginners: Interactive Dashboard Fundamentals](https://coursera.org/verify/J7IG3MATXZIX) — Coursera, Apr 2026
+- [MySQL with Information Technology](https://coursera.org/verify/LF5Q9YESHH3S) — Coursera, Apr 2026
 
 ## Connect With Me
 
