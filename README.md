@@ -22,16 +22,33 @@ I enjoy working with data to understand patterns, prepare useful reports, and bu
 - **Applications:** Streamlit
 - **Tools:** Jupyter Notebook, Git, GitHub, Microsoft Excel, Power BI
 
-## Selected Projects
+## All GitHub Projects
 
-| Project | What it covers |
-|---|---|
-| [AI Vision Intelligence](https://github.com/krishankantpandey359-droid/AI-Vision-Intelligence) | Hand-gesture recognition using MediaPipe landmarks and machine learning |
-| [Car Price Prediction](https://github.com/krishankantpandey359-droid/Car_Price_Prediction) | Regression modelling and evaluation for used-car price estimation |
-| [Sales Data Analysis](https://github.com/krishankantpandey359-droid/Sales-data-analysis-python) | Data cleaning, exploratory analysis, and sales insights |
-| [EduPro Course Demand & Revenue Forecasting](https://github.com/krishankantpandey359-droid/EduPro-Course-Demand-Revenue-Forecasting) | Course demand, transaction analysis, and revenue forecasting |
-| [Nassau Shipping Route Analysis](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis) | Shipping data analysis and lead-time exploration |
-| [GDP Dashboard](https://github.com/krishankantpandey359-droid/gdp-dashboard) | GDP data exploration and interactive visualization |
+### Data Analysis & Visualization
+
+1. [Sales Data Analysis Using Python](https://github.com/krishankantpandey359-droid/Sales-data-analysis-python) — Sales data cleaning, exploratory analysis, and insights using Python.
+2. [Weather Data Analysis](https://github.com/krishankantpandey359-droid/Weather-Data-Analysis) — Weather trends and historical climate data exploration.
+3. [Car Dataset Exploratory Data Analysis](https://github.com/krishankantpandey359-droid/Car---Dataset-----EDA) — Exploratory analysis of vehicle attributes, prices, and relationships.
+4. [Unemployment Analysis](https://github.com/krishankantpandey359-droid/Unemployment_Analysis) — Analysis of unemployment trends in the available dataset.
+5. [Employee Data Science Project](https://github.com/krishankantpandey359-droid/Employee-Data-Science-Project) — HR data analysis, data preparation, and analytical workflow.
+6. [Telecom Data Science Project](https://github.com/krishankantpandey359-droid/Telecom-Data-Science-Project) — Mobile phone specifications analysis.
+7. [Statistics Module Assignment](https://github.com/krishankantpandey359-droid/Statistics-Module-Assignment) — Applied statistical analysis and coursework.
+8. [Arrowstack Task 1: Employee Attrition EDA](https://github.com/krishankantpandey359-droid/Arrowstack--Task-1-Employee-Attrition--EDA) — Exploratory analysis of employee attrition data.
+9. [Arrowstack Task 2: Retail Demand & Basket Analysis](https://github.com/krishankantpandey359-droid/Arrowstack-Task-2-Retail-Demand-Basket-Analysis) — Retail transaction analysis and product basket patterns.
+10. [GDP Dashboard](https://github.com/krishankantpandey359-droid/gdp-dashboard) — Interactive visualization of World Bank GDP data.
+11. [Nassau Shipping Route Analysis](https://github.com/krishankantpandey359-droid/nassau-shipping-route-analysis) — Shipping records and delivery lead-time exploration.
+
+### Machine Learning & AI
+
+12. [Car Price Prediction](https://github.com/krishankantpandey359-droid/Car_Price_Prediction) — Used-car price modelling with regression algorithms and model evaluation.
+13. [Sales Prediction](https://github.com/krishankantpandey359-droid/Sales_Prediction) — Advertising data analysis and sales prediction using regression models.
+14. [AI Vision Intelligence](https://github.com/krishankantpandey359-droid/AI-Vision-Intelligence) — Hand-gesture recognition using MediaPipe landmarks and machine learning.
+15. [EduPro: Course Demand & Revenue Forecasting](https://github.com/krishankantpandey359-droid/EduPro-Course-Demand-Revenue-Forecasting) — Course demand, transaction analysis, and revenue forecasting.
+16. [Iris Intelligence Pro](https://github.com/krishankantpandey359-droid/Iris-Intelligence-Pro) — Iris classification with machine learning and model evaluation.
+
+### Software Development
+
+17. [Smart Contract Remix](https://github.com/krishankantpandey359-droid/Smart--Contract--Remix) — Educational Solidity smart-contract exercises and testing.
 
 ## Certifications & Coursera Projects
 
