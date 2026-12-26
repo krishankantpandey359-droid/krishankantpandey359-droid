@@ -63,6 +63,9 @@ I enjoy working with data to understand patterns, prepare useful reports, and bu
 - [Fundamentals of Visualization with Tableau](https://coursera.org/verify/VDL79CRASNZF) — University of California, Davis, Apr 2026
 - [Introduction to Relational Databases (RDBMS)](https://coursera.org/verify/FCBUXVZ7714J) — IBM, Apr 2026
 
+- [Data Science Capstone](https://coursera.org/verify/VP5SSUH5OHIV) — Johns Hopkins University, Oct 2026
+- [Research Methodologies](https://coursera.org/verify/MBJX8JEREDT3) — Queen Mary University of London, Sep 2026
+
 ### Guided Projects
 
 - [Power BI for Beginners: Interactive Dashboard Fundamentals](https://coursera.org/verify/J7IG3MATXZIX) — Coursera, Apr 2026
